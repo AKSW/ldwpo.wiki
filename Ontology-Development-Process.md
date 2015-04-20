@@ -30,6 +30,7 @@ formalization stages in an ontology development process. Knowledge acquisition
 could be seen as the point of major interaction among the knowledge
 engineers and domain experts. Here, most of ontology’s elements are listed
 and defined. Interactively, it considers the following tasks
+
 ***
 * Competence questions generation includes interviewing the domain
 experts, asking them to elaborate the questions that the ontology must
