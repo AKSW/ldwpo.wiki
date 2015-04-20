@@ -14,7 +14,6 @@ which in their turn can be decomposed into tasks:
 
 1. **Ontology Specification activity** defines ontology development costs, taking
 into account:
-***
 
 ***
 * The purpose identification underlies why ontology has to be developed
