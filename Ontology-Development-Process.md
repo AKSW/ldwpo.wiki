@@ -12,9 +12,8 @@ the ontology development process.
 Based on these features, the process is organized into four main activities,
 which in their turn can be decomposed into tasks:
 
-1. **Ontology Specification** activity defines ontology development costs, taking
+1. **Ontology Specification activity** defines ontology development costs, taking
 into account:
-
 ***
 * The purpose identification underlies why ontology has to be developed
 in regard to the existing ontology space.
@@ -24,11 +23,13 @@ the users?”, “what are the intention for using it?”, and so on.
 and other sources with relevant information.
 * The reuse consideration selects existing ontologies and vocabularies
 as candidates to provide established pieces of knowledge.
-2. Knowledge Acquisition activity comprehends the conceptualization and
+
+2. **Knowledge Acquisition activity** comprehends the conceptualization and
 formalization stages in an ontology development process. Knowledge acquisition
 could be seen as the point of major interaction among the knowledge
 engineers and domain experts. Here, most of ontology’s elements are listed
-and defined. Interactively, it considers the following tasks:
+and defined. Interactively, it considers the following tasks
+***
 * Competence questions generation includes interviewing the domain
 experts, asking them to elaborate the questions that the ontology must
 answer. It is an easy way to get/understand the terms, relationships used
@@ -57,16 +58,20 @@ considered data properties that explicitly are features of the class.
 symmetrical, and reflexive features for each object property.
 * The data properties refinement defines the supported datatype and
 its functionality feature for each data property.
-3. Ontology Implementation activity with minor interaction with domain
+
+3. **Ontology Implementation activity** interaction with domain
 experts is reserved to:
+***
 * The instances creation specifies the terms considered as samples of
 each class.
 * The data properties allocation assigns the value(s) of internal properties
 for each instance.
 * The object properties allocation connects a particular instance to
 the other instances of the domain.
-4. Ontology Verification activity is related to check if an ontology meets
+
+4. **Ontology Verification activity** is related to check if an ontology meets
 the requirements by:
+***
 * The knowledge sources consideration compares the consistency of
 the represented knowledge in the ontology to the accepted understanding
 of the domain based on the knowledge sources.
