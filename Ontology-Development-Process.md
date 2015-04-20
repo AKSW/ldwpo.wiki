@@ -25,7 +25,7 @@ and other sources with relevant information.
 * The reuse consideration selects existing ontologies and vocabularies
 as candidates to provide established pieces of knowledge.
 
-2. **Knowledge Acquisition activity** comprehends the conceptualization and
++2. **Knowledge Acquisition activity** comprehends the conceptualization and
 formalization stages in an ontology development process. Knowledge acquisition
 could be seen as the point of major interaction among the knowledge
 engineers and domain experts. Here, most of ontology’s elements are listed
