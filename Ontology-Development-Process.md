@@ -11,7 +11,8 @@ the ontology development process.
 
 Based on these features, the process is organized into four main activities,
 which in their turn can be decomposed into tasks:
-*1. Ontology Specification activity defines ontology development costs, taking
+
+1. **Ontology Specification** activity defines ontology development costs, taking
 into account:
 
 ***
